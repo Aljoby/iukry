@@ -1,0 +1,1000 @@
+<!DOCTYPE html> <html lang="ar" dir="rtl"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>رحلة داخل المخ والجهاز العصبي </title> <style> :root{
+ --navy:#14213d;
+ --blue:#2878b5;
+ --cyan:#54c6d3;
+ --purple:#7657c8;
+ --pink:#ff7d9c;
+ --cream:#f5f7fc;
+ --ink:#243047;
+ --white:#fff;
+ --shadow:0 14px 35px #1d355716}
+ *{
+ box-sizing:border-box}
+ html{
+ scroll-behavior:smooth}
+ body{
+ margin:0;
+ font-family:Tahoma,Arial,sans-serif;
+ color:var(--ink);
+ background:var(--cream);
+ line-height:1.9}
+ a{
+ color:inherit;
+ text-decoration:none}
+ button{
+ font:inherit;
+ cursor:pointer}
+ .topbar{
+ position:sticky;
+ top:0;
+ z-index:10;
+ background:#fffF;
+ backdrop-filter:blur(12px);
+ box-shadow:0 2px 14px #16213b12}
+ .nav{
+ max-width:1120px;
+ margin:auto;
+ padding:10px 18px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:16px}
+ .brand{
+ font-weight:900;
+ color:var(--purple);
+ font-size:1.15rem}
+ .navlinks{
+ display:flex;
+ gap:16px;
+ flex-wrap:wrap;
+ font-size:.9rem}
+ .navlinks a:hover{
+ color:var(--blue)}
+ .hero{
+ background:radial-gradient(circle at 15% 15%,#9beaf0 0,transparent 27%),linear-gradient(130deg,#283c85,#6f55ba 60%,#2d9aac);
+ color:#fff;
+ padding:70px 18px 60px;
+ overflow:hidden}
+ .hero-inner{
+ max-width:1120px;
+ margin:auto;
+ display:grid;
+ grid-template-columns:1.2fr .8fr;
+ gap:28px;
+ align-items:center}
+ .eyebrow{
+ display:inline-block;
+ background:#ffffff28;
+ border:1px solid #ffffff55;
+ border-radius:30px;
+ padding:4px 14px}
+ .hero h1{
+ font-size:clamp(2.1rem,5vw,4rem);
+ line-height:1.25;
+ margin:12px 0}
+ .hero p{
+ font-size:1.1rem;
+ max-width:680px;
+ color:#f1f4ff}
+ .hero-art{
+ min-height:255px;
+ display:grid;
+ place-items:center}
+ .brain-emoji{
+ font-size:9rem;
+ filter:drop-shadow(0 12px 12px #18245b55);
+ animation:float 3s ease-in-out infinite}
+ .orbit{
+ position:absolute;
+ border:1px solid #ffffff66;
+ border-radius:50%;
+ width:250px;
+ height:180px;
+ transform:rotate(-25deg)}
+ @keyframes float{
+ 50%{
+ transform:translateY(-12px)}
+ }
+ .btn{
+ border:0;
+ background:#fff;
+ color:#453693;
+ padding:10px 18px;
+ border-radius:10px;
+ font-weight:bold;
+ display:inline-block;
+ margin-top:10px}
+ .wrap{
+ max-width:1120px;
+ margin:auto;
+ padding:28px 18px}
+ .section-title{
+ text-align:center;
+ margin:12px 0 24px}
+ .section-title h2{
+ color:var(--navy);
+ font-size:1.9rem;
+ margin-bottom:2px}
+ .section-title p{
+ color:#66728a;
+ margin-top:4px}
+ .grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:16px}
+ .card{
+ background:#fff;
+ border-radius:17px;
+ padding:20px;
+ box-shadow:var(--shadow);
+ border:1px solid #e8edf5}
+ .card h3{
+ margin:4px 0 6px;
+ color:#344b82}
+ .icon{
+ font-size:2rem}
+ .wide{
+ grid-column:span 2}
+ .band{
+ background:#eaf1ff;
+ padding:12px 0}
+ .diagram{
+ background:#fff;
+ border-radius:20px;
+ padding:24px;
+ box-shadow:var(--shadow);
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:20px;
+ align-items:center}
+ .diagram img{
+ width:100%;
+ border-radius:14px;
+ max-height:330px;
+ object-fit:cover;
+ background:#e8f4ff}
+ .list{
+ padding-right:22px}
+ .list li{
+ padding:4px 0}
+ .tag{
+ display:inline-block;
+ background:#edf4ff;
+ color:#365da0;
+ padding:3px 10px;
+ border-radius:20px;
+ font-size:.85rem;
+ margin:3px}
+ .steps{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:12px}
+ .step{
+ background:white;
+ border-radius:15px;
+ padding:18px;
+ text-align:center;
+ box-shadow:var(--shadow)}
+ .number{
+ width:38px;
+ height:38px;
+ border-radius:50%;
+ background:var(--purple);
+ color:white;
+ margin:auto;
+ font-weight:bold;
+ line-height:38px}
+ .quiz{
+ max-width:760px;
+ margin:auto;
+ background:#fff;
+ border-radius:18px;
+ padding:22px;
+ box-shadow:var(--shadow)}
+ .question{
+ border-bottom:1px solid #edf0f5;
+ padding:14px 0}
+ .question p{
+ font-weight:bold;
+ margin:0 0 8px}
+ .option{
+ display:block;
+ margin:5px 0;
+ padding:7px 10px;
+ border-radius:8px;
+ background:#f6f8fc;
+ cursor:pointer}
+ .option:hover{
+ background:#edf0ff}
+ .quiz button{
+ background:var(--purple);
+ color:#fff;
+ border:0;
+ border-radius:9px;
+ padding:10px 18px;
+ margin-top:14px}
+ .result{
+ font-weight:bold;
+ margin-top:12px}
+ .fact{
+ border-right:5px solid var(--cyan);
+ background:#e8fbfc;
+ padding:14px 17px;
+ border-radius:8px}
+ .gallery{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:14px}
+ .gallery figure{
+ background:#fff;
+ border-radius:15px;
+ overflow:hidden;
+ margin:0;
+ box-shadow:var(--shadow)}
+ .gallery img{
+ display:block;
+ width:100%;
+ height:190px;
+ object-fit:cover}
+ .gallery figcaption{
+ padding:10px 14px;
+ font-weight:bold}
+ .footer{
+ text-align:center;
+ background:var(--navy);
+ color:#e4eaff;
+ padding:25px 12px;
+ margin-top:28px}
+ .small{
+ font-size:.9rem;
+ color:#6a7589}
+ .notice{
+ font-size:.9rem;
+ color:#6b7182}
+ .page-panel{
+ display:none;
+ min-height:65vh}
+ .page-panel.active{
+ display:block}
+ .page-tabs{
+ display:flex;
+ gap:8px;
+ flex-wrap:wrap;
+ justify-content:center;
+ margin:12px 0 24px}
+ .tab-button{
+ border:0;
+ border-radius:999px;
+ padding:8px 15px;
+ background:#e9eefe;
+ color:#354a83}
+ .tab-button.active{
+ background:#7657c8;
+ color:#fff}
+ .searchbox{
+ display:block;
+ width:min(560px,100%);
+ margin:0 auto 20px;
+ padding:12px 14px;
+ border:1px solid #d9e0ee;
+ border-radius:12px;
+ font:inherit}
+ .flash-card{
+ min-height:190px;
+ display:grid;
+ place-items:center;
+ text-align:center;
+ background:linear-gradient(135deg,#fff,#eef2ff);
+ cursor:pointer}
+ .progress{
+ height:10px;
+ background:#e6eaf2;
+ border-radius:99px;
+ overflow:hidden}
+ .progress span{
+ display:block;
+ height:100%;
+ width:0;
+ background:linear-gradient(90deg,#54c6d3,#7657c8);
+ transition:width .3s}
+ .timeline{
+ border-right:3px solid #7657c8;
+ padding-right:20px}
+ .timeline article{
+ position:relative;
+ padding:4px 12px 14px}
+ .timeline article:before{
+ content:"";
+ position:absolute;
+ right:-28px;
+ top:13px;
+ width:12px;
+ height:12px;
+ border-radius:50%;
+ background:#54c6d3;
+ border:3px solid white}
+ .mini-game{
+ background:#fff;
+ border-radius:18px;
+ padding:22px;
+ box-shadow:var(--shadow)}
+ .answer-box{
+ font-size:1.2rem;
+ font-weight:bold;
+ color:#453693;
+ min-height:48px}
+ .page-title{
+ background:linear-gradient(130deg,#283c85,#6f55ba);
+ color:#fff;
+ padding:28px;
+ border-radius:18px;
+ text-align:center}
+ .page-title h2{
+ margin:0;
+ font-size:2rem}
+ .page-note{
+ padding:12px;
+ background:#fff8df;
+ border-radius:10px;
+ color:#665018}
+ /* ===== إضافات الواجهة الموسعة ===== */ :root{
+ --glow:#9cf2e8;
+ --soft-pink:#fff0f4;
+ --soft-yellow:#fff8df;
+ --deep:#172554;
+ --line:#e5eaf2}
+ body{
+ background-image:radial-gradient(#dfe9ff 1px,transparent 1px);
+ background-size:22px 22px}
+ button:focus-visible,a:focus-visible,input:focus-visible{
+ outline:3px solid #54c6d3;
+ outline-offset:3px}
+ .navlinks a{
+ padding:5px 8px;
+ border-radius:8px}
+ .navlinks a:hover{
+ background:#edf4ff}
+ .hero{
+ position:relative}
+ .hero:after{
+ content:"";
+ position:absolute;
+ width:180px;
+ height:180px;
+ border:1px solid #ffffff35;
+ border-radius:50%;
+ left:6%;
+ bottom:-85px}
+ .hero .btn{
+ transition:transform .2s,box-shadow .2s}
+ .hero .btn:hover{
+ transform:translateY(-3px);
+ box-shadow:0 8px 22px #10194435}
+ .card,.step,.gallery figure,.quiz,.diagram{
+ transition:transform .2s,box-shadow .2s}
+ .card:hover,.step:hover,.gallery figure:hover{
+ transform:translateY(-4px);
+ box-shadow:0 16px 34px #1d355722}
+ .card p{
+ margin-bottom:0}
+ .section-title{
+ scroll-margin-top:100px}
+ .section-kicker{
+ letter-spacing:.04em;
+ color:#7657c8;
+ font-weight:bold}
+ .pill-row{
+ display:flex;
+ flex-wrap:wrap;
+ gap:8px;
+ justify-content:center;
+ margin:15px 0}
+ .pill{
+ border:1px solid #dce5fa;
+ padding:4px 12px;
+ border-radius:99px;
+ background:white;
+ color:#405782}
+ .stat-row{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:12px;
+ margin:18px 0}
+ .stat-box{
+ text-align:center;
+ padding:17px;
+ background:#fff;
+ border-radius:15px;
+ box-shadow:var(--shadow)}
+ .stat-box b{
+ display:block;
+ color:var(--purple);
+ font-size:1.45rem}
+ .image-card{
+ position:relative;
+ overflow:hidden}
+ .image-card img{
+ transition:transform .4s}
+ .image-card:hover img{
+ transform:scale(1.04)}
+ .image-credit{
+ font-size:.78rem;
+ color:#737f94;
+ padding:0 14px 12px}
+ .image-board{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:14px}
+ .image-board figure{
+ margin:0;
+ background:#fff;
+ border-radius:15px;
+ overflow:hidden;
+ box-shadow:var(--shadow)}
+ .image-board img{
+ width:100%;
+ height:150px;
+ object-fit:cover;
+ display:block}
+ .image-board figcaption{
+ padding:9px 12px;
+ font-weight:bold}
+ .callout{
+ padding:17px 20px;
+ border-radius:14px;
+ background:linear-gradient(120deg,#e6fbfc,#f3edff);
+ border:1px solid #dbe8f5}
+ .callout strong{
+ color:#563d8c}
+ .lesson-card{
+ background:#fff;
+ border-radius:18px;
+ padding:22px;
+ box-shadow:var(--shadow);
+ margin:14px 0}
+ .lesson-card h3{
+ color:#344b82;
+ margin-top:0}
+ .two-col{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:16px}
+ .table-wrap{
+ overflow-x:auto;
+ background:white;
+ border-radius:15px;
+ box-shadow:var(--shadow)}
+ table{
+ border-collapse:collapse;
+ width:100%;
+ min-width:560px}
+ th,td{
+ text-align:right;
+ border-bottom:1px solid #edf0f5;
+ padding:12px 14px}
+ th{
+ background:#edf2ff;
+ color:#344b82}
+ .toggle-detail{
+ border:0;
+ background:#edf1ff;
+ color:#453693;
+ padding:7px 12px;
+ border-radius:8px}
+ .detail-text{
+ display:none;
+ margin-top:10px;
+ padding:10px;
+ background:#f6f8fc;
+ border-radius:9px}
+ .detail-text.open{
+ display:block}
+ .flash-card{
+ border:2px dashed #b4b7ed;
+ transition:transform .2s}
+ .flash-card:active{
+ transform:scale(.99)}
+ .quiz .option input{
+ accent-color:#7657c8}
+ .quiz .question:focus-within{
+ background:#fcfcff}
+ .result.success{
+ color:#16835b}
+ .result.try{
+ color:#a35b00}
+ .progress{
+ margin-top:14px}
+ .progress span{
+ border-radius:99px}
+ .badge{
+ display:inline-block;
+ background:#e7fbf4;
+ color:#16704f;
+ padding:3px 9px;
+ border-radius:30px;
+ font-size:.8rem}
+ .timeline article{
+ background:#fff;
+ border-radius:10px;
+ margin:5px 0;
+ box-shadow:0 3px 10px #1d355710}
+ .mini-game button{
+ min-width:92px}
+ .fact{
+ margin-top:18px}
+ .daily-tip{
+ background:#fff1f5;
+ border-right:5px solid var(--pink);
+ padding:14px 18px;
+ border-radius:10px}
+ .sitemap{
+ display:flex;
+ flex-wrap:wrap;
+ gap:8px;
+ justify-content:center}
+ .sitemap a{
+ background:#fff;
+ padding:7px 12px;
+ border-radius:9px;
+ border:1px solid #e6eaf3;
+ color:#405782}
+ .sitemap a:hover{
+ background:#edf4ff}
+ .footer a{
+ color:#b8eaff;
+ text-decoration:underline}
+ @media(max-width:760px){
+ .stat-row{
+ grid-template-columns:1fr 1fr}
+ .image-board{
+ grid-template-columns:1fr 1fr}
+ .two-col{
+ grid-template-columns:1fr}
+ }
+ @media(max-width:480px){
+ .image-board{
+ grid-template-columns:1fr}
+ .stat-row{
+ grid-template-columns:1fr 1fr}
+ }
+ @media(max-width:760px){
+ .hero-inner,.diagram{
+ grid-template-columns:1fr}
+ .hero-art{
+ min-height:150px}
+ .brain-emoji{
+ font-size:7rem}
+ .grid{
+ grid-template-columns:1fr 1fr}
+ .wide{
+ grid-column:span 2}
+ .steps{
+ grid-template-columns:1fr 1fr}
+ .gallery{
+ grid-template-columns:1fr 1fr}
+ .nav{
+ align-items:flex-start;
+ flex-direction:column}
+ .navlinks{
+ gap:10px}
+ }
+ @media(max-width:480px){
+ .grid,.gallery{
+ grid-template-columns:1fr}
+ .wide{
+ grid-column:auto}
+ .steps{
+ grid-template-columns:1fr}
+ .hero{
+ padding-top:44px}
+ }
+ </style> </head> <body> <div class="topbar"> <nav class="nav"> <a class="brand" href="#home" onclick="showPage('home');
+ return false">🧠 عالم الأعصاب </a> <div class="navlinks"> <a href="#home" onclick="showPage('home');
+ return false">الرئيسية </a> <a href="#" onclick="showPage('brain-page');
+ return false">أجزاء المخ </a> <a href="#" onclick="showPage('nerves-page');
+ return false">الأعصاب </a> <a href="#" onclick="showPage('senses-page');
+ return false">الحواس </a> <a href="#" onclick="showPage('health-page');
+ return false">صحة الدماغ </a> <a href="#" onclick="showPage('quiz-page');
+ return false">الاختبارات </a> </div> </nav> </div> <div class="page-panel active" id="home"> <header class="hero" id="home"> <div class="hero-inner"> <div> <span class="eyebrow">موقع تعليمي مبسّط </span> <h1>رحلة داخل المخ<br>والجهاز العصبي </h1> <p>اكتشف كيف يفكر جسمك، وكيف تنتقل الرسائل بين المخ والحبل الشوكي والأعصاب في كل لحظة. </p> <a class="btn" href="#intro">ابدأ الاستكشاف ↓ </a> </div> <div class="hero-art"> <div class="orbit"> </div> <div class="brain-emoji" aria-label="رمز المخ">🧠 </div> </div> </div> </header> <main> <section class="wrap" id="intro"> <div class="section-title"> <h2>ما الجهاز العصبي؟ </h2> <p>شبكة اتصال وتحكّم تساعد الجسم على فهم العالم والاستجابة له. </p> </div> <div class="grid"> <article class="card"> <div class="icon">🧠 </div> <h3>المخ </h3> <p>يعالج المعلومات ويساعدنا على التفكير والتعلّم والتذكّر، كما ينسّق كثيرًا من حركات الجسم. </p> </article> <article class="card"> <div class="icon">🪢 </div> <h3>الحبل الشوكي </h3> <p>حزمة من الأعصاب داخل العمود الفقري، تنقل الرسائل بين المخ وأجزاء الجسم. </p> </article> <article class="card"> <div class="icon">⚡ </div> <h3>الأعصاب </h3> <p>مسارات تنتشر في الجسم وتحمل إشارات حسية وحركية بين الجسم والجهاز العصبي المركزي. </p> </article> </div> </section> <div class="band" id="brain"> <section class="wrap"> <div class="section-title"> <h2>أجزاء المخ ووظائفها </h2> <p>تعمل الأجزاء معًا، ولكل جزء أدوار مهمة. </p> </div> <div class="diagram"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Brain_Nervous_System.png/640px-Brain_Nervous_System.png" alt="رسم تعليمي للمخ والجهاز العصبي" onerror="this.style.display='none'"> <div> <h3>المخ ليس مسؤولًا عن مهمة واحدة </h3> <p>تتعاون مناطق المخ لمعالجة الحواس واللغة والحركة والذاكرة. هذه أوصاف مبسطة، لأن الوظائف غالبًا تشترك فيها عدة مناطق. </p> <ul class="list"> <li> <b>المخ: </b> التفكير والذاكرة والحواس والحركة الإرادية. </li> <li> <b>المخيخ: </b> التوازن وتنسيق الحركة. </li> <li> <b>جذع الدماغ: </b> يشارك في تنظيم وظائف أساسية مثل التنفس. </li> </ul> <span class="tag">التفكير </span> <span class="tag">الحواس </span> <span class="tag">الحركة </span> </div> </div> </section> </div> <section class="wrap" id="nerves"> <div class="section-title"> <h2>كيف تنتقل الرسالة العصبية؟ </h2> <p>مثال: عندما تلمس شيئًا ساخنًا. </p> </div> <div class="steps"> <div class="step"> <div class="number">١ </div> <h3>استشعار </h3> <p>مستقبلات الجلد تلاحظ الحرارة. </p> </div> <div class="step"> <div class="number">٢ </div> <h3>إرسال </h3> <p>تنتقل إشارة عبر الأعصاب. </p> </div> <div class="step"> <div class="number">٣ </div> <h3>معالجة </h3> <p>يعالج الجهاز العصبي المعلومات. </p> </div> <div class="step"> <div class="number">٤ </div> <h3>استجابة </h3> <p>تتحرك اليد بعيدًا عن مصدر الحرارة. </p> </div> </div> <p class="fact"> <b>معلومة: </b> بعض الاستجابات السريعة، مثل سحب اليد، قد تبدأ عبر دوائر انعكاسية في الحبل الشوكي قبل أن نشعر بالتفاصيل كاملة. </p> </section> <div class="band"> <section class="wrap"> <div class="section-title"> <h2>معلومات سريعة </h2> <p>حقائق تساعدك على تذكّر الدرس. </p> </div> <div class="grid"> <article class="card"> <h3>🧩 الجهاز المركزي </h3> <p>يتكوّن أساسًا من المخ والحبل الشوكي. </p> </article> <article class="card"> <h3>🌐 الجهاز الطرفي </h3> <p>يشمل الأعصاب التي تصل الجهاز المركزي ببقية الجسم. </p> </article> <article class="card"> <h3>👀 الحواس </h3> <p>تساعدنا على جمع معلومات عن البيئة المحيطة. </p> </article> <article class="card"> <h3>💪 الحركة </h3> <p>ترسل الأعصاب الحركية أوامر إلى العضلات. </p> </article> <article class="card"> <h3>📚 التعلّم </h3> <p>يساعد المخ على اكتساب معلومات ومهارات جديدة. </p> </article> <article class="card"> <h3>😴 النوم </h3> <p>النوم مهم لصحة الجسم والذاكرة والتركيز. </p> </article> </div> </section> </div> <section class="wrap"> <div class="section-title"> <h2>صور ورسومات توضيحية </h2> <p>يمكنك استبدال الصور بصور من كتابك أو من مصادر مناسبة. </p> </div> <div class="gallery"> <figure> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Brain_Nervous_System.png/640px-Brain_Nervous_System.png" alt="المخ والجهاز العصبي" onerror="this.src='https://placehold.co/600x400/e8f4ff/344b82?text=Brain+and+nerves'"> <figcaption>المخ والأعصاب </figcaption> </figure> <figure> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Neuron.svg/512px-Neuron.svg.png" alt="خلية عصبية" onerror="this.src='https://placehold.co/600x400/f5ecff/7657c8?text=Neuron'"> <figcaption>خلية عصبية </figcaption> </figure> <figure> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Spinal_cord.png/512px-Spinal_cord.png" alt="الحبل الشوكي" onerror="this.src='https://placehold.co/600x400/e8fbfc/2878b5?text=Spinal+cord'"> <figcaption>الحبل الشوكي </figcaption> </figure> </div> <p class="notice">ملاحظة: تحتاج الصور إلى اتصال بالإنترنت. إذا لم تظهر، سيظهر بدلها مربع توضيحي. </p> </section> <div class="band" id="quiz"> <section class="wrap"> <div class="section-title"> <h2>اختبر نفسك 🎯 </h2> <p>اختر إجابة واحدة لكل سؤال، ثم اضغط «اعرض النتيجة». </p> </div> <form class="quiz" id="quizForm"> <div class="question"> <p>١. ما العضو الذي يعالج كثيرًا من المعلومات ويساعد على التفكير؟ </p> <label class="option"> <input type="radio" name="q1" value="a"> المخ </label> <label class="option"> <input type="radio" name="q1" value="b"> المعدة </label> <label class="option"> <input type="radio" name="q1" value="c"> الرئة </label> </div> <div class="question"> <p>٢. أين يوجد الحبل الشوكي؟ </p> <label class="option"> <input type="radio" name="q2" value="a"> داخل العمود الفقري </label> <label class="option"> <input type="radio" name="q2" value="b"> داخل القدم </label> <label class="option"> <input type="radio" name="q2" value="c"> داخل اليد </label> </div> <div class="question"> <p>٣. ما وظيفة الأعصاب بشكل عام؟ </p> <label class="option"> <input type="radio" name="q3" value="a"> نقل الإشارات </label> <label class="option"> <input type="radio" name="q3" value="b"> هضم الطعام </label> <label class="option"> <input type="radio" name="q3" value="c"> صنع العظام </label> </div> <div class="question"> <p>٤. أي جزء يساعد على التوازن وتنسيق الحركة؟ </p> <label class="option"> <input type="radio" name="q4" value="a"> المخيخ </label> <label class="option"> <input type="radio" name="q4" value="b"> الجلد </label> <label class="option"> <input type="radio" name="q4" value="c"> القلب </label> </div> <button type="submit">اعرض النتيجة </button> <div class="result" id="result" aria-live="polite"> </div> </form> </section> </div> <section class="wrap"> <div class="section-title"> <h2>ملخّص الدرس </h2> </div> <div class="card wide" style="margin:auto;
+ max-width:850px"> <p>الجهاز العصبي شبكة تساعد الجسم على استقبال المعلومات ومعالجتها وإرسال الاستجابات. يتكوّن من المخ والحبل الشوكي والأعصاب. عندما تعمل هذه الأجزاء معًا، نستطيع أن نشعر ونتحرك ونتعلّم ونتفاعل مع ما حولنا. </p> <p> <b>سؤال للتفكير: </b> ما الإشارات التي قد يرسلها جسمك عندما تسمع صوتًا مفاجئًا؟ </p> </div> </section> <section class="wrap"> <div class="section-title"> <span class="section-kicker">نظرة سريعة </span> <h2>أرقام ومحطات في الرحلة </h2> <p>معلومات تمهيدية لفهم أجزاء الموقع. </p> </div> <div class="stat-row"> <div class="stat-box"> <b>٣ </b>مكوّنات رئيسية </div> <div class="stat-box"> <b>٥ </b>حواس معروفة </div> <div class="stat-box"> <b>٤ </b>خطوات في المثال </div> <div class="stat-box"> <b>١٢ </b>سؤالًا في الاختبار </div> </div> <div class="callout"> <strong>طريقة استخدام الموقع: </strong> افتح الصفحات من القائمة، اقرأ البطاقات، جرّب أدوات البحث والاختبارات، ثم راجع بطاقات التذكّر. </div> </section> <div class="band"> <section class="wrap"> <div class="section-title"> <h2>رحلة الإشارة العصبية </h2> <p>من استقبال المعلومة إلى تنفيذ الاستجابة. </p> </div> <div class="steps"> <div class="step"> <div class="number">١ </div> <h3>معلومة </h3> <p>يتغير شيء في الجسم أو البيئة المحيطة. </p> </div> <div class="step"> <div class="number">٢ </div> <h3>مستقبِل </h3> <p>تلتقط خلية أو نهاية عصبية هذا التغيّر. </p> </div> <div class="step"> <div class="number">٣ </div> <h3>رسالة </h3> <p>تنتقل الإشارة عبر مسارات عصبية مناسبة. </p> </div> <div class="step"> <div class="number">٤ </div> <h3>استجابة </h3> <p>يستجيب الجسم بحركة أو إحساس أو فعل آخر. </p> </div> </div> </section> </div> <section class="wrap"> <div class="section-title"> <h2>صندوق مصطلحات </h2> <p>كلمات أساسية ستراها في صفحات الموقع. </p> </div> <div class="table-wrap"> <table> <thead> <tr> <th>المصطلح </th> <th>معناه المبسّط </th> <th>مثال </th> </tr> </thead> <tbody> <tr> <td>إشارة عصبية </td> <td>رسالة تنتقل في الجهاز العصبي. </td> <td>إحساس اليد بالحرارة. </td> </tr> <tr> <td>مثير </td> <td>تغير يسبب استجابة. </td> <td>ضوء ساطع أو صوت مفاجئ. </td> </tr> <tr> <td>استجابة </td> <td>رد فعل الجسم على المثير. </td> <td>إغلاق العين عند الضوء. </td> </tr> <tr> <td>خلية عصبية </td> <td>خلية تستقبل وتنقل المعلومات. </td> <td>عصبون حسي. </td> </tr> <tr> <td>منعكس </td> <td>استجابة سريعة وتلقائية. </td> <td>سحب اليد من جسم ساخن. </td> </tr> </tbody> </table> </div> </section> <section class="wrap"> <div class="section-title"> <h2>معرض صور إضافي </h2> <p>صور تعليمية مرتبطة بموضوع الجهاز العصبي. </p> </div> <div class="image-board"> <figure> <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Neuron.svg/512px-Neuron.svg.png" alt="رسم خلية عصبية" onerror="this.src='https://placehold.co/500x300/eeeaff/6247a9?text=Neuron'"> <figcaption>خلية عصبية </figcaption> </figure> <figure> <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Brain_Nervous_System.png/640px-Brain_Nervous_System.png" alt="رسم الجهاز العصبي" onerror="this.src='https://placehold.co/500x300/e8f4ff/344b82?text=Nervous+system'"> <figcaption>الجهاز العصبي </figcaption> </figure> <figure> <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Spinal_cord.png/512px-Spinal_cord.png" alt="رسم الحبل الشوكي" onerror="this.src='https://placehold.co/500x300/e8fbfc/2878b5?text=Spinal+cord'"> <figcaption>الحبل الشوكي </figcaption> </figure> <figure> <img loading="lazy" src="https://placehold.co/500x300/fff0f4/8b4260?text=Five+senses" alt="رسم توضيحي للحواس"> <figcaption>الحواس الخمس </figcaption> </figure> </div> <p class="notice">قد تتطلب الصور اتصالًا بالإنترنت. إذا لم تظهر صورة، سيظهر مكانها رسم بديل. </p> </section> <section class="wrap"> <div class="section-title"> <h2>أسئلة تفكير ومراجعة </h2> </div> <div class="two-col"> <article class="card"> <h3>فكّر ثم أجب </h3> <ol> <li>كيف تعرف أن كوب الماء بارد؟ </li> <li>ما الفرق بين الإحساس والحركة؟ </li> <li>لماذا نسحب اليد بسرعة عند لمس جسم ساخن؟ </li> <li>كيف تساعد الحواس المخ على فهم البيئة؟ </li> </ol> </article> <article class="card"> <h3>تحدي الملاحظة </h3> <p>راقب حركة يدك أثناء التقاط قلم. اكتب ما الذي احتجت إليه: رؤية القلم، تقدير مكانه، تحريك اليد، ثم الإمساك به. </p> <span class="badge">تجربة آمنة </span> </article> </div> </section> </main> </div> <main class="page-panel wrap" id="brain-page"> <div class="page-title"> <h2>أجزاء المخ بالتفصيل 🧠 </h2> <p>تعرّف على مناطق رئيسية وأدوارها المبسطة </p> </div> <div class="page-tabs"> <button class="tab-button active" onclick="filterCards('brain-cards','all',this)">الكل </button> <button class="tab-button" onclick="filterCards('brain-cards','thinking',this)">التفكير </button> <button class="tab-button" onclick="filterCards('brain-cards','movement',this)">الحركة </button> <button class="tab-button" onclick="filterCards('brain-cards','senses',this)">الحواس </button> </div> <input class="searchbox" placeholder="ابحث عن جزء من المخ..." oninput="searchCards('brain-cards',this.value)"> <div class="grid" id="brain-cards"> <article class="card searchable" data-category="thinking"> <div class="icon">🧠 </div> <h3>المخ </h3> <p>التفكير والتعلّم والذاكرة واللغة. </p> </article> <article class="card searchable" data-category="movement"> <div class="icon">🧠 </div> <h3>المخيخ </h3> <p>التوازن وتنسيق الحركات الدقيقة. </p> </article> <article class="card searchable" data-category="movement"> <div class="icon">🧠 </div> <h3>جذع الدماغ </h3> <p>يساعد على تنظيم وظائف أساسية مثل التنفس واليقظة. </p> </article> <article class="card searchable" data-category="thinking"> <div class="icon">🧠 </div> <h3>الفص الجبهي </h3> <p>يساهم في التخطيط والانتباه والحركة الإرادية. </p> </article> <article class="card searchable" data-category="senses"> <div class="icon">🧠 </div> <h3>الفص الجداري </h3> <p>يعالج معلومات حسية مثل اللمس ومكان الجسم. </p> </article> <article class="card searchable" data-category="senses"> <div class="icon">🧠 </div> <h3>الفص الصدغي </h3> <p>يساهم في السمع واللغة والذاكرة. </p> </article> <article class="card searchable" data-category="senses"> <div class="icon">🧠 </div> <h3>الفص القذالي </h3> <p>يعالج جانبًا كبيرًا من المعلومات البصرية. </p> </article> <article class="card searchable" data-category="senses"> <div class="icon">🧠 </div> <h3>المهاد </h3> <p>يمرر كثيرًا من المعلومات الحسية إلى مناطق المخ. </p> </article> <article class="card searchable" data-category="thinking"> <div class="icon">🧠 </div> <h3>تحت المهاد </h3> <p>يساعد في تنظيم حرارة الجسم والجوع والنوم. </p> </article> <article class="card searchable" data-category="thinking"> <div class="icon">🧠 </div> <h3>الحُصين </h3> <p>له دور مهم في تكوين الذكريات والتعلّم. </p> </article> <article class="card searchable" data-category="thinking"> <div class="icon">🧠 </div> <h3>اللوزة الدماغية </h3> <p>تشارك في معالجة الانفعالات وبعض الذكريات. </p> </article> <article class="card searchable" data-category="thinking"> <div class="icon">🧠 </div> <h3>الجسم الثفني </h3> <p>يربط نصفي المخ ويساعدهما على تبادل المعلومات. </p> </article> <article class="card searchable" data-category="thinking"> <div class="icon">🧠 </div> <h3>الانتباه </h3> <p>يساعدنا على التركيز في معلومة أو مهمة لفترة. </p> </article> <article class="card searchable" data-category="thinking"> <div class="icon">🧠 </div> <h3>الذاكرة العاملة </h3> <p>تحتفظ بمعلومات قليلة مؤقتًا أثناء إنجاز مهمة. </p> </article> <article class="card searchable" data-category="movement"> <div class="icon">🧠 </div> <h3>القشرة الحركية </h3> <p>تشارك في تخطيط وتنفيذ كثير من الحركات الإرادية. </p> </article> <article class="card searchable" data-category="senses"> <div class="icon">🧠 </div> <h3>القشرة السمعية </h3> <p>تشارك في معالجة المعلومات التي تصل من الأذن. </p> </article> <article class="card searchable" data-category="senses"> <div class="icon">🧠 </div> <h3>القشرة البصرية </h3> <p>تشارك في تفسير معلومات قادمة من العين. </p> </article> <article class="card searchable" data-category="thinking"> <div class="icon">🧠 </div> <h3>الشبكات العصبية </h3> <p>مجموعات مترابطة من الخلايا تتعاون لمعالجة المعلومات. </p> </article> </div> <section class="lesson-card"> <h3>كيف تعمل المناطق معًا؟ </h3> <p>عندما تقرأ كلمة، تستقبل العين شكلها، وتعالج مناطق بصرية تفاصيلها، وتساعد مناطق اللغة والذاكرة على فهمها. ثم قد تختار أن تنطقها أو تكتبها. هذا المثال يوضح أن أداء مهمة واحدة يحتاج تعاونًا بين أجزاء متعددة. </p> <button class="toggle-detail" onclick="toggleDetail(this)">أظهر مثالًا إضافيًا </button> <p class="detail-text">عند رمي كرة، تلاحظ العين حركتها، ويقدّر المخ اتجاهها، وتنسّق مناطق الحركة والعضلات حركة الذراع واليد. </p> </section> <div class="pill-row"> <span class="pill">اللغة </span> <span class="pill">التخطيط </span> <span class="pill">الذاكرة </span> <span class="pill">الحركة </span> <span class="pill">الإحساس </span> </div> <h3>خريطة مبسطة للمخ </h3> <div class="diagram"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Brain_Nervous_System.png/640px-Brain_Nervous_System.png" alt="رسم المخ والجهاز العصبي"> <p>لاحظ كيف يتصل المخ بالحبل الشوكي، وكيف تمتد الأعصاب إلى أنحاء الجسم. </p> </div> </main> <main class="page-panel wrap" id="nerves-page"> <div class="page-title"> <h2>الأعصاب والحبل الشوكي ⚡ </h2> <p>كيف تتواصل أجزاء الجسم؟ </p> </div> <div class="grid"> <article class="card"> <div class="icon">🔌 </div> <h3>الجهاز العصبي المركزي </h3> <p>يتكوّن من المخ والحبل الشوكي، ويعالج كثيرًا من الإشارات. </p> </article> <article class="card"> <div class="icon">🔌 </div> <h3>الجهاز العصبي الطرفي </h3> <p>الأعصاب التي تصل الجهاز المركزي بأعضاء الجسم. </p> </article> <article class="card"> <div class="icon">🔌 </div> <h3>الأعصاب الحسية </h3> <p>تنقل معلومات من المستقبلات إلى الجهاز العصبي المركزي. </p> </article> <article class="card"> <div class="icon">🔌 </div> <h3>الأعصاب الحركية </h3> <p>تنقل أوامر إلى العضلات والغدد. </p> </article> <article class="card"> <div class="icon">🔌 </div> <h3>العصبون </h3> <p>خلية متخصصة تستقبل الإشارات وتنقلها إلى خلايا أخرى. </p> </article> <article class="card"> <div class="icon">🔌 </div> <h3>المشبك العصبي </h3> <p>منطقة اتصال تنتقل عبرها الإشارة بين الخلايا العصبية. </p> </article> <article class="card"> <div class="icon">🔌 </div> <h3>الحبل الشوكي </h3> <p>مسار رئيسي للرسائل، ويساهم في بعض الاستجابات الانعكاسية. </p> </article> <article class="card"> <div class="icon">🔌 </div> <h3>المنعكس </h3> <p>استجابة سريعة وتلقائية لمثير معين، مثل سحب اليد. </p> </article> <article class="card"> <div class="icon">🔌 </div> <h3>المستقبل الحسي </h3> <p>جزء يلتقط تغيرًا مثل الضوء أو الصوت أو الحرارة. </p> </article> <article class="card"> <div class="icon">🔌 </div> <h3>الناقل العصبي </h3> <p>مادة كيميائية تساعد على نقل الإشارة بين بعض الخلايا العصبية. </p> </article> <article class="card"> <div class="icon">🔌 </div> <h3>العصب </h3> <p>حزمة من الألياف العصبية تنقل معلومات بين أجزاء الجسم. </p> </article> <article class="card"> <div class="icon">🔌 </div> <h3>التنسيق </h3> <p>تعاون الأعصاب والعضلات لإنجاز حركة منظمة. </p> </article> </div> <div class="two-col"> <article class="lesson-card"> <h3>اتجاهات الرسائل </h3> <p>بعض الإشارات تصعد من الجسم نحو الجهاز العصبي المركزي، وبعضها ينزل من الجهاز المركزي نحو العضلات أو الأعضاء. </p> </article> <article class="lesson-card"> <h3>تواصل الخلايا </h3> <p>تتواصل الخلايا العصبية بوسائل كهربائية وكيميائية، وتنتقل المعلومات عبر شبكات كثيرة. </p> </article> </div> <h3>مسار الرسالة عند لمس شيء ساخن </h3> <div class="timeline"> <article> <b>المثير: </b> حرارة عالية تلامس الجلد. </article> <article> <b>المستقبل: </b> نهايات حسية تلتقط التغير. </article> <article> <b>الإشارة: </b> تنتقل الرسائل عبر مسارات عصبية. </article> <article> <b>الاستجابة: </b> تنقبض عضلات اليد وتبتعد عن مصدر الحرارة. </article> <article> <b>الإحساس الواعي: </b> يدرك المخ الحرارة والألم. </article> </div> <div class="diagram"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Neuron.svg/512px-Neuron.svg.png" alt="رسم خلية عصبية"> <div> <h3>أجزاء الخلية العصبية </h3> <ul> <li>الزوائد الشجيرية تستقبل إشارات. </li> <li>جسم الخلية يحتوي على النواة. </li> <li>المحور العصبي ينقل الإشارة بعيدًا عن جسم الخلية. </li> <li>النهايات العصبية تتواصل مع خلايا أخرى. </li> </ul> </div> </div> </main> <main class="page-panel wrap" id="senses-page"> <div class="page-title"> <h2>الحواس وكيف يفهمها المخ 👁️ </h2> <p>تستقبل الحواس المعلومات، ثم يفسرها الدماغ. </p> </div> <div class="grid"> <article class="card"> <div class="icon">✨ </div> <h3>البصر </h3> <p>تلتقط العين الضوء، ثم تنتقل المعلومات البصرية إلى المخ. </p> </article> <article class="card"> <div class="icon">✨ </div> <h3>السمع </h3> <p>تلتقط الأذن الاهتزازات الصوتية ويعالج المخ خصائص الصوت. </p> </article> <article class="card"> <div class="icon">✨ </div> <h3>الشم </h3> <p>تلتقط مستقبلات الأنف جزيئات الروائح. </p> </article> <article class="card"> <div class="icon">✨ </div> <h3>التذوق </h3> <p>تساعد براعم التذوق على تمييز نكهات مختلفة. </p> </article> <article class="card"> <div class="icon">✨ </div> <h3>اللمس </h3> <p>تستشعر مستقبلات الجلد الضغط والحرارة والبرودة. </p> </article> <article class="card"> <div class="icon">✨ </div> <h3>التوازن </h3> <p>تشارك الأذن الداخلية والمخيخ ومعلومات النظر في حفظ التوازن. </p> </article> <article class="card"> <div class="icon">✨ </div> <h3>الإحساس بالألم </h3> <p>ينبه الجسم إلى احتمال وجود ضرر أو مشكلة. </p> </article> <article class="card"> <div class="icon">✨ </div> <h3>الإحساس بالحرارة </h3> <p>يساعدنا على ملاحظة الدفء والبرودة. </p> </article> <article class="card"> <div class="icon">✨ </div> <h3>إحساس وضع الجسم </h3> <p>تخبر مستقبلات العضلات والمفاصل المخ بمكان الأطراف. </p> </article> </div> <div class="lesson-card"> <h3>كيف نعرف صوتًا مألوفًا؟ </h3> <p>تلتقط الأذن الصوت، ثم يعالج المخ خصائصه ويربطها بالخبرات السابقة. لذلك قد نتعرف على صوت صديق أو أحد أفراد الأسرة. </p> </div> <div class="fact"> <b>جرّب بأمان: </b> أغمض عينيك لثوانٍ واستمع للأصوات حولك، ثم لاحظ كيف يساعدك السمع على معرفة ما يحدث. لا تستخدم أشياء حادة أو ساخنة في التجارب. </div> </main> <main class="page-panel wrap" id="health-page"> <div class="page-title"> <h2>كيف نحافظ على صحة الدماغ؟ 🌱 </h2> <p>عادات يومية مفيدة للجسم والذهن. </p> </div> <div class="grid"> <article class="card"> <div class="icon">💚 </div> <h3>النوم الكافي </h3> <p>يساعد النوم المنتظم على الراحة والتعلّم والتركيز. </p> </article> <article class="card"> <div class="icon">💚 </div> <h3>الغذاء المتوازن </h3> <p>تناول أطعمة متنوعة واشرب الماء بانتظام. </p> </article> <article class="card"> <div class="icon">💚 </div> <h3>الحركة </h3> <p>النشاط البدني مفيد للصحة العامة والمزاج. </p> </article> <article class="card"> <div class="icon">💚 </div> <h3>التعلّم </h3> <p>القراءة والتدرب على مهارات جديدة ينشطان التفكير. </p> </article> <article class="card"> <div class="icon">💚 </div> <h3>الراحة من الشاشات </h3> <p>خذ استراحات قصيرة وحافظ على وضعية جلوس مريحة. </p> </article> <article class="card"> <div class="icon">💚 </div> <h3>السلامة </h3> <p>استخدم الخوذة وحزام الأمان لحماية الرأس. </p> </article> <article class="card"> <div class="icon">💚 </div> <h3>العلاقات الجيدة </h3> <p>الحديث واللعب والتواصل يدعم الصحة النفسية. </p> </article> <article class="card"> <div class="icon">💚 </div> <h3>تنظيم الوقت </h3> <p>وازن بين الدراسة والراحة والهوايات. </p> </article> <article class="card"> <div class="icon">💚 </div> <h3>طلب المساعدة </h3> <p>تحدث مع شخص بالغ موثوق إذا شعرت بقلق أو تعب. </p> </article> </div> <div class="daily-tip"> <b>تذكير لطيف: </b> لا يوجد تمرين واحد يجعل الدماغ خارقًا؛ العادات المتوازنة والتعلّم المستمر مفيدان للصحة العامة. </div> <section class="lesson-card"> <h3>قائمة عادات أسبوعية </h3> <label> <input type="checkbox"> نمت في وقت مناسب معظم الأيام </label> <br> <label> <input type="checkbox"> تحركت أو مارست نشاطًا أحبه </label> <br> <label> <input type="checkbox"> أخذت استراحة من الشاشة </label> <br> <label> <input type="checkbox"> تعلمت شيئًا جديدًا </label> <br> <label> <input type="checkbox"> تحدثت مع شخص أثق به </label> </section> <p class="page-note">هذه معلومات تعليمية عامة، ولا تغني عن سؤال مختص صحي عند وجود مشكلة. </p> <h3>روتين يومي للتوازن </h3> <div class="steps"> <div class="step"> <div class="number">١ </div> <h3>نَم جيدًا </h3> <p>حاول الالتزام بوقت نوم مناسب. </p> </div> <div class="step"> <div class="number">٢ </div> <h3>تحرّك </h3> <p>اختر نشاطًا تحبه كل يوم. </p> </div> <div class="step"> <div class="number">٣ </div> <h3>تعلّم </h3> <p>اقرأ أو جرّب مهارة جديدة. </p> </div> <div class="step"> <div class="number">٤ </div> <h3>استرح </h3> <p>خذ فترات راحة واشرب الماء. </p> </div> </div> </main> <main class="page-panel wrap" id="quiz-page"> <div class="page-title"> <h2>مركز التحديات والاختبارات 🎯 </h2> <p>اختبارات قصيرة وبطاقات مراجعة. </p> </div> <div class="page-tabs"> <button class="tab-button active" onclick="showQuizTab('quiz-main',this)">اختبار شامل </button> <button class="tab-button" onclick="showQuizTab('quiz-truefalse',this)">صح أم خطأ </button> <button class="tab-button" onclick="showQuizTab('flashcards',this)">بطاقات المراجعة </button> </div> <div id="quiz-main" class="quiz-tab"> <form class="quiz" id="bigQuiz"> <div id="bigQuestions"> </div> <button type="submit">احسب نتيجتي </button> <div class="result" id="bigResult"> </div> <div class="progress"> <span id="progressBar"> </span> </div> </form> </div> <div id="quiz-truefalse" class="quiz-tab" style="display:none"> <div class="mini-game"> <h3 id="tfQuestion">المخ جزء من الجهاز العصبي المركزي. </h3> <button onclick="answerTF(true)">صح </button> <button onclick="answerTF(false)">خطأ </button> <div class="result" id="tfResult"> </div> <p id="tfCount">السؤال ١ من ٥ </p> </div> </div> <div id="flashcards" class="quiz-tab" style="display:none"> <div class="card flash-card" onclick="nextFlashcard()"> <div> <div class="icon">🗂️ </div> <h3 id="flashTitle">المخيخ </h3> <p id="flashText">اضغط البطاقة لترى الإجابة. </p> <small>اضغط للانتقال أو إظهار الإجابة </small> </div> </div> <p class="small" id="flashCount"> </p> </div> <section class="lesson-card"> <h3>أسئلة وأجوبة سريعة </h3> <details> <summary>ما الفرق بين المخ والجهاز العصبي؟ </summary> <p>المخ جزء من الجهاز العصبي، والجهاز العصبي يشمل أيضًا الحبل الشوكي والأعصاب. </p> </details> <details> <summary>هل كل الإشارات العصبية تصل إلى المخ أولًا؟ </summary> <p>ليس دائمًا؛ بعض الاستجابات الانعكاسية يمكن أن تبدأ عبر الحبل الشوكي. </p> </details> <details> <summary>كيف أراجع الدرس؟ </summary> <p>اقرأ البطاقات، غطّ الإجابات، ثم اشرح المفهوم بكلماتك. </p> </details> <details> <summary>لماذا توجد صور كثيرة؟ </summary> <p>الصور والرسوم تساعد على تصور الأعضاء والمسارات، وقد تختلف حسب مصدر الصورة. </p> </details> </section> </main> <section class="wrap" id="glossary-extra"> <div class="section-title"> <span class="section-kicker">قاموس مبسّط </span> <h2>مصطلحات إضافية في المخ والأعصاب </h2> <p>راجع الكلمات الآتية، وحاول شرح كل واحدة منها بأسلوبك. </p> </div> <div class="grid"> <article class="card"> <span class="badge">مصطلح 001 </span> <h3>الخلية </h3> <p>أصغر وحدة حية تكوّن أجسام الكائنات. </p> </article> <article class="card"> <span class="badge">مصطلح 002 </span> <h3>النسيج </h3> <p>مجموعة خلايا تتعاون لأداء وظيفة. </p> </article> <article class="card"> <span class="badge">مصطلح 003 </span> <h3>العضو </h3> <p>جزء من الجسم يؤدي وظيفة أو أكثر. </p> </article> <article class="card"> <span class="badge">مصطلح 004 </span> <h3>المستقبل </h3> <p>تركيب يلتقط تغيرًا في الجسم أو البيئة. </p> </article> <article class="card"> <span class="badge">مصطلح 005 </span> <h3>المثير </h3> <p>تغيّر يمكن أن يؤدي إلى استجابة. </p> </article> <article class="card"> <span class="badge">مصطلح 006 </span> <h3>الاستجابة </h3> <p>فعل أو إحساس يحدث بعد استقبال معلومة. </p> </article> <article class="card"> <span class="badge">مصطلح 007 </span> <h3>الإحساس </h3> <p>وعي الجسم بمعلومة مثل اللمس أو الصوت. </p> </article> <article class="card"> <span class="badge">مصطلح 008 </span> <h3>الحركة الإرادية </h3> <p>حركة نقوم بها بوعي مثل رفع اليد. </p> </article> <article class="card"> <span class="badge">مصطلح 009 </span> <h3>الحركة اللاإرادية </h3> <p>حركة لا نتحكم بها عادة بوعي كامل. </p> </article> <article class="card"> <span class="badge">مصطلح 010 </span> <h3>المنعكس </h3> <p>استجابة سريعة وتلقائية لمثير. </p> </article> <article class="card"> <span class="badge">مصطلح 011 </span> <h3>العصبون الحسي </h3> <p>خلية تنقل معلومات حسية باتجاه الجهاز المركزي. </p> </article> <article class="card"> <span class="badge">مصطلح 012 </span> <h3>العصبون الحركي </h3> <p>خلية توصل أوامر إلى العضلات أو الغدد. </p> </article> <article class="card"> <span class="badge">مصطلح 013 </span> <h3>العصبون الرابط </h3> <p>يساعد على نقل المعلومات بين خلايا عصبية. </p> </article> <article class="card"> <span class="badge">مصطلح 014 </span> <h3>المحور العصبي </h3> <p>امتداد طويل ينقل الإشارة بعيدًا عن جسم الخلية. </p> </article> <article class="card"> <span class="badge">مصطلح 015 </span> <h3>الزوائد الشجيرية </h3> <p>تستقبل معلومات من خلايا أخرى. </p> </article> <article class="card"> <span class="badge">مصطلح 016 </span> <h3>جسم الخلية </h3> <p>الجزء الذي يحتوي على نواة الخلية العصبية. </p> </article> <article class="card"> <span class="badge">مصطلح 017 </span> <h3>النهايات العصبية </h3> <p>أجزاء تتصل بخلايا أخرى وتنقل الإشارة. </p> </article> <article class="card"> <span class="badge">مصطلح 018 </span> <h3>المشبك </h3> <p>منطقة اتصال بين خلية عصبية وخلية أخرى. </p> </article> <article class="card"> <span class="badge">مصطلح 019 </span> <h3>الناقل العصبي </h3> <p>مادة تساعد على انتقال الإشارة في بعض المشابك. </p> </article> <article class="card"> <span class="badge">مصطلح 020 </span> <h3>الغلاف العازل </h3> <p>طبقة تحيط بمحاور بعض الخلايا وتساعد في سرعة الإشارة. </p> </article> <article class="card"> <span class="badge">مصطلح 021 </span> <h3>المادة الرمادية </h3> <p>نسيج عصبي يحتوي على أجسام خلايا واتصالات. </p> </article> <article class="card"> <span class="badge">مصطلح 022 </span> <h3>المادة البيضاء </h3> <p>نسيج غني بألياف عصبية تربط مناطق مختلفة. </p> </article> <article class="card"> <span class="badge">مصطلح 023 </span> <h3>القشرة المخية </h3> <p>طبقة خارجية من المخ تشارك في وظائف متعددة. </p> </article> <article class="card"> <span class="badge">مصطلح 024 </span> <h3>نصفا المخ </h3> <p>الجانبان الأيمن والأيسر المتصلان ببعضهما. </p> </article> <article class="card"> <span class="badge">مصطلح 025 </span> <h3>الذاكرة </h3> <p>قدرة الدماغ على حفظ المعلومات واسترجاعها. </p> </article> <article class="card"> <span class="badge">مصطلح 026 </span> <h3>الانتباه </h3> <p>تركيز الذهن على معلومة أو مهمة. </p> </article> <article class="card"> <span class="badge">مصطلح 027 </span> <h3>التعلّم </h3> <p>اكتساب معرفة أو مهارة من الخبرة والتدريب. </p> </article> <article class="card"> <span class="badge">مصطلح 028 </span> <h3>التوازن </h3> <p>المحافظة على وضع الجسم أثناء الوقوف أو الحركة. </p> </article> <article class="card"> <span class="badge">مصطلح 029 </span> <h3>التنسيق </h3> <p>تنظيم عمل أجزاء الجسم لإنجاز حركة دقيقة. </p> </article> <article class="card"> <span class="badge">مصطلح 030 </span> <h3>المنبه البصري </h3> <p>معلومة ضوئية تستقبلها العين. </p> </article> <article class="card"> <span class="badge">مصطلح 031 </span> <h3>المنبه السمعي </h3> <p>اهتزازات صوتية تلتقطها الأذن. </p> </article> <article class="card"> <span class="badge">مصطلح 032 </span> <h3>مستقبلات الجلد </h3> <p>نهايات متخصصة تستشعر اللمس والحرارة وغيرها. </p> </article> <article class="card"> <span class="badge">مصطلح 033 </span> <h3>الجهاز المركزي </h3> <p>المخ والحبل الشوكي. </p> </article> <article class="card"> <span class="badge">مصطلح 034 </span> <h3>الجهاز الطرفي </h3> <p>الأعصاب التي تصل أجزاء الجسم بالجهاز المركزي. </p> </article> <article class="card"> <span class="badge">مصطلح 035 </span> <h3>الجهاز الذاتي </h3> <p>قسم ينظم كثيرًا من الوظائف الداخلية تلقائيًا. </p> </article> <article class="card"> <span class="badge">مصطلح 036 </span> <h3>الجهاز الودي </h3> <p>يساعد الجسم على الاستعداد للنشاط في مواقف معينة. </p> </article> <article class="card"> <span class="badge">مصطلح 037 </span> <h3>الجهاز نظير الودي </h3> <p>يساعد الجسم على الراحة واستعادة التوازن. </p> </article> <article class="card"> <span class="badge">مصطلح 038 </span> <h3>النبضة العصبية </h3> <p>تغير كهربائي ينتقل على طول الخلية العصبية. </p> </article> <article class="card"> <span class="badge">مصطلح 039 </span> <h3>الدماغ </h3> <p>اسم شائع للعضو الذي يضم المخ والمخيخ وجذع الدماغ. </p> </article> <article class="card"> <span class="badge">مصطلح 040 </span> <h3>الحاجز الدموي الدماغي </h3> <p>حاجز انتقائي يساعد على حماية أنسجة الدماغ. </p> </article> <article class="card"> <span class="badge">مصطلح 041 </span> <h3>السائل الدماغي الشوكي </h3> <p>سائل يحيط بالدماغ والحبل الشوكي ويساعد على حمايتهما. </p> </article> <article class="card"> <span class="badge">مصطلح 042 </span> <h3>الجمجمة </h3> <p>عظام تحيط بالدماغ وتحميه. </p> </article> <article class="card"> <span class="badge">مصطلح 043 </span> <h3>العمود الفقري </h3> <p>عظام تحيط بالحبل الشوكي وتدعمه. </p> </article> <article class="card"> <span class="badge">مصطلح 044 </span> <h3>المهارة الحركية </h3> <p>حركة تتطور بالممارسة والتدريب. </p> </article> <article class="card"> <span class="badge">مصطلح 045 </span> <h3>التركيز </h3> <p>الانتباه إلى المهمة وتقليل التشتت. </p> </article> <article class="card"> <span class="badge">مصطلح 046 </span> <h3>الاسترخاء </h3> <p>حالة راحة تساعد الجسم على الهدوء. </p> </article> <article class="card"> <span class="badge">مصطلح 047 </span> <h3>الإيقاع اليومي </h3> <p>نمط يومي يؤثر في النوم واليقظة. </p> </article> <article class="card"> <span class="badge">مصطلح 048 </span> <h3>المعالجة الحسية </h3> <p>تنظيم المعلومات التي تصل عبر الحواس. </p> </article> <article class="card"> <span class="badge">مصطلح 049 </span> <h3>التغذية الراجعة </h3> <p>معلومة تساعد الجسم على تعديل الحركة أو السلوك. </p> </article> <article class="card"> <span class="badge">مصطلح 050 </span> <h3>الإدراك </h3> <p>تفسير المعلومات الحسية وفهم معناها. </p> </article> <article class="card"> <span class="badge">مصطلح 051 </span> <h3>اللغة </h3> <p>نظام تواصل يستخدم كلمات وأصواتًا ورموزًا. </p> </article> <article class="card"> <span class="badge">مصطلح 052 </span> <h3>الذاكرة قصيرة الأمد </h3> <p>احتفاظ مؤقت بقدر محدود من المعلومات. </p> </article> <article class="card"> <span class="badge">مصطلح 053 </span> <h3>الذاكرة طويلة الأمد </h3> <p>احتفاظ بالمعلومات والخبرات لفترة طويلة. </p> </article> <article class="card"> <span class="badge">مصطلح 054 </span> <h3>الاستجابة للمؤثر </h3> <p>تغيّر في نشاط الجسم بعد وصول معلومة. </p> </article> <article class="card"> <span class="badge">مصطلح 055 </span> <h3>شبكة عصبية </h3> <p>خلايا واتصالات تعمل معًا لمعالجة المعلومات. </p> </article> <article class="card"> <span class="badge">مصطلح 056 </span> <h3>العصب القحفي </h3> <p>عصب يرتبط بالدماغ وينقل معلومات أو أوامر. </p> </article> <article class="card"> <span class="badge">مصطلح 057 </span> <h3>العصب الشوكي </h3> <p>عصب يتصل بالحبل الشوكي ويصل الجسم بالجهاز المركزي. </p> </article> <article class="card"> <span class="badge">مصطلح 058 </span> <h3>المهاد </h3> <p>منطقة تساعد في تمرير معلومات حسية إلى مناطق المخ. </p> </article> <article class="card"> <span class="badge">مصطلح 059 </span> <h3>تحت المهاد </h3> <p>منطقة تشارك في تنظيم الجوع والحرارة والنوم. </p> </article> <article class="card"> <span class="badge">مصطلح 060 </span> <h3>الحُصين </h3> <p>منطقة لها دور مهم في الذاكرة والتعلم. </p> </article> <article class="card"> <span class="badge">مصطلح 061 </span> <h3>اللوزة الدماغية </h3> <p>منطقة تشارك في معالجة بعض الانفعالات. </p> </article> <article class="card"> <span class="badge">مصطلح 062 </span> <h3>الفص الجبهي </h3> <p>جزء أمامي يشارك في التخطيط والانتباه والحركة. </p> </article> <article class="card"> <span class="badge">مصطلح 063 </span> <h3>الفص الجداري </h3> <p>جزء يشارك في معالجة اللمس ومعلومات الجسم. </p> </article> <article class="card"> <span class="badge">مصطلح 064 </span> <h3>الفص الصدغي </h3> <p>جزء يشارك في السمع واللغة والذاكرة. </p> </article> <article class="card"> <span class="badge">مصطلح 065 </span> <h3>الفص القذالي </h3> <p>جزء يشارك في معالجة الرؤية. </p> </article> <article class="card"> <span class="badge">مصطلح 066 </span> <h3>القشرة الحركية </h3> <p>منطقة تشارك في التحكم بالحركة الإرادية. </p> </article> <article class="card"> <span class="badge">مصطلح 067 </span> <h3>القشرة الحسية </h3> <p>منطقة تستقبل جوانب من المعلومات الحسية. </p> </article> <article class="card"> <span class="badge">مصطلح 068 </span> <h3>القشرة السمعية </h3> <p>منطقة تشارك في معالجة الأصوات. </p> </article> <article class="card"> <span class="badge">مصطلح 069 </span> <h3>القشرة البصرية </h3> <p>منطقة تشارك في معالجة الصور. </p> </article> <article class="card"> <span class="badge">مصطلح 070 </span> <h3>جذع الدماغ </h3> <p>جزء يصل الدماغ بالحبل الشوكي ويشارك بوظائف أساسية. </p> </article> <article class="card"> <span class="badge">مصطلح 071 </span> <h3>المخيخ </h3> <p>جزء يساهم في التوازن وتنسيق الحركة. </p> </article> <article class="card"> <span class="badge">مصطلح 072 </span> <h3>الأذن الداخلية </h3> <p>تضم أجزاء تشارك في السمع والتوازن. </p> </article> <article class="card"> <span class="badge">مصطلح 073 </span> <h3>العين </h3> <p>عضو يستقبل الضوء ويساعد على الإبصار. </p> </article> <article class="card"> <span class="badge">مصطلح 074 </span> <h3>الأنف </h3> <p>عضو يلتقط جزيئات الروائح. </p> </article> <article class="card"> <span class="badge">مصطلح 075 </span> <h3>اللسان </h3> <p>عضو يشارك في التذوق والكلام. </p> </article> <article class="card"> <span class="badge">مصطلح 076 </span> <h3>الجلد </h3> <p>عضو يحوي مستقبلات حسية كثيرة. </p> </article> <article class="card"> <span class="badge">مصطلح 077 </span> <h3>العضلة </h3> <p>نسيج ينقبض وينبسط لإنتاج الحركة. </p> </article> <article class="card"> <span class="badge">مصطلح 078 </span> <h3>الغدة </h3> <p>عضو يفرز مواد تساعد على تنظيم وظائف الجسم. </p> </article> <article class="card"> <span class="badge">مصطلح 079 </span> <h3>التنفس </h3> <p>عملية يتبادل فيها الجسم الغازات مع البيئة. </p> </article> <article class="card"> <span class="badge">مصطلح 080 </span> <h3>النبض </h3> <p>إيقاع ضربات القلب التي تدفع الدم. </p> </article> <article class="card"> <span class="badge">مصطلح 081 </span> <h3>العناية بالدماغ </h3> <p>عادات عامة مثل النوم والحركة والسلامة. </p> </article> <article class="card"> <span class="badge">مصطلح 082 </span> <h3>الخوذة </h3> <p>وسيلة حماية للرأس عند بعض الأنشطة. </p> </article> <article class="card"> <span class="badge">مصطلح 083 </span> <h3>استراحة الشاشة </h3> <p>وقت قصير بعيد عن الأجهزة لإراحة العين والجسم. </p> </article> <article class="card"> <span class="badge">مصطلح 084 </span> <h3>النوم المنتظم </h3> <p>مواعيد نوم واستيقاظ متقاربة ومناسبة. </p> </article> <article class="card"> <span class="badge">مصطلح 085 </span> <h3>النشاط البدني </h3> <p>حركة الجسم مثل المشي واللعب والرياضة. </p> </article> <article class="card"> <span class="badge">مصطلح 086 </span> <h3>الماء </h3> <p>سائل يحتاجه الجسم ليعمل بصورة طبيعية. </p> </article> <article class="card"> <span class="badge">مصطلح 087 </span> <h3>التعلّم النشط </h3> <p>مراجعة بالممارسة والسؤال والشرح. </p> </article> <article class="card"> <span class="badge">مصطلح 088 </span> <h3>التجربة الآمنة </h3> <p>نشاط تعليمي لا يعرّض الشخص للأذى. </p> </article> <article class="card"> <span class="badge">مصطلح 089 </span> <h3>الملاحظة </h3> <p>الانتباه إلى تفاصيل ظاهرة وتسجيلها. </p> </article> <article class="card"> <span class="badge">مصطلح 090 </span> <h3>الفرضية </h3> <p>توقع قابل للفحص حول سؤال علمي. </p> </article> <article class="card"> <span class="badge">مصطلح 091 </span> <h3>المعلومة العلمية </h3> <p>معرفة مبنية على الأدلة والبحث. </p> </article> <article class="card"> <span class="badge">مصطلح 092 </span> <h3>الرسم التوضيحي </h3> <p>صورة تساعد على شرح فكرة أو تركيب. </p> </article> <article class="card"> <span class="badge">مصطلح 093 </span> <h3>النموذج </h3> <p>تمثيل مبسط لشيء حقيقي أو عملية. </p> </article> <article class="card"> <span class="badge">مصطلح 094 </span> <h3>القياس </h3> <p>تحديد مقدار باستخدام طريقة أو أداة. </p> </article> <article class="card"> <span class="badge">مصطلح 095 </span> <h3>التواصل </h3> <p>إرسال المعلومات واستقبالها بين الأطراف. </p> </article> <article class="card"> <span class="badge">مصطلح 096 </span> <h3>الاستكشاف </h3> <p>البحث وطرح الأسئلة لفهم موضوع. </p> </article> <article class="card"> <span class="badge">مصطلح 097 </span> <h3>المراجعة </h3> <p>إعادة قراءة المعلومات أو التدرب عليها. </p> </article> <article class="card"> <span class="badge">مصطلح 098 </span> <h3>السؤال العلمي </h3> <p>سؤال محدد يمكن البحث عن إجابته. </p> </article> <article class="card"> <span class="badge">مصطلح 099 </span> <h3>المعلومة الحسية </h3> <p>بيانات تصل إلى الجهاز العصبي عبر الحواس. </p> </article> <article class="card"> <span class="badge">مصطلح 100 </span> <h3>الألياف العصبية </h3> <p>امتدادات خلوية تنقل الإشارات. </p> </article> <article class="card"> <span class="badge">مصطلح 101 </span> <h3>التكيف </h3> <p>تغير يساعد الكائن على التعامل مع البيئة. </p> </article> <article class="card"> <span class="badge">مصطلح 102 </span> <h3>السلامة الشخصية </h3> <p>خطوات تقلل احتمال حدوث إصابة. </p> </article> <article class="card"> <span class="badge">مصطلح 103 </span> <h3>الصحة النفسية </h3> <p>حالة تتعلق بالمشاعر والتعامل مع الحياة. </p> </article> <article class="card"> <span class="badge">مصطلح 104 </span> <h3>التوازن بين الدراسة والراحة </h3> <p>تنظيم الوقت بين العمل والاستراحة. </p> </article> </div> </section> <section class="wrap" id="glossary-extra"> <div class="section-title"> <span class="section-kicker">قاموس موسّع</span> <h2>مصطلحات إضافية في المخ والأعصاب</h2> <p>راجع الكلمات وحاول شرحها بأسلوبك.</p> </div> <div class="grid"> <article class="card">
+<span class="badge">مصطلح 001</span>
+<h3>الخلية</h3>
+<p>أصغر وحدة حية تكوّن أجسام الكائنات.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 002</span>
+<h3>النسيج</h3>
+<p>مجموعة خلايا تتعاون لأداء وظيفة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 003</span>
+<h3>العضو</h3>
+<p>جزء من الجسم يؤدي وظيفة أو أكثر.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 004</span>
+<h3>المستقبل</h3>
+<p>تركيب يلتقط تغيرًا في الجسم أو البيئة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 005</span>
+<h3>المثير</h3>
+<p>تغيّر يمكن أن يؤدي إلى استجابة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 006</span>
+<h3>الاستجابة</h3>
+<p>فعل أو إحساس يحدث بعد استقبال معلومة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 007</span>
+<h3>الإحساس</h3>
+<p>وعي الجسم بمعلومة مثل اللمس أو الصوت.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 008</span>
+<h3>الحركة الإرادية</h3>
+<p>حركة نقوم بها بوعي مثل رفع اليد.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 009</span>
+<h3>الحركة اللاإرادية</h3>
+<p>حركة لا نتحكم بها عادة بوعي كامل.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 010</span>
+<h3>المنعكس</h3>
+<p>استجابة سريعة وتلقائية لمثير.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 011</span>
+<h3>العصبون الحسي</h3>
+<p>خلية تنقل معلومات حسية باتجاه الجهاز المركزي.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 012</span>
+<h3>العصبون الحركي</h3>
+<p>خلية توصل أوامر إلى العضلات أو الغدد.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 013</span>
+<h3>العصبون الرابط</h3>
+<p>يساعد على نقل المعلومات بين خلايا عصبية.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 014</span>
+<h3>المحور العصبي</h3>
+<p>امتداد طويل ينقل الإشارة بعيدًا عن جسم الخلية.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 015</span>
+<h3>الزوائد الشجيرية</h3>
+<p>تستقبل معلومات من خلايا أخرى.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 016</span>
+<h3>جسم الخلية</h3>
+<p>الجزء الذي يحتوي على نواة الخلية العصبية.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 017</span>
+<h3>النهايات العصبية</h3>
+<p>أجزاء تتصل بخلايا أخرى وتنقل الإشارة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 018</span>
+<h3>المشبك</h3>
+<p>منطقة اتصال بين خلية عصبية وخلية أخرى.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 019</span>
+<h3>الناقل العصبي</h3>
+<p>مادة تساعد على انتقال الإشارة في بعض المشابك.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 020</span>
+<h3>الغلاف العازل</h3>
+<p>طبقة تحيط بمحاور بعض الخلايا وتساعد في سرعة الإشارة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 021</span>
+<h3>المادة الرمادية</h3>
+<p>نسيج عصبي يحتوي على أجسام خلايا واتصالات.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 022</span>
+<h3>المادة البيضاء</h3>
+<p>نسيج غني بألياف عصبية تربط مناطق مختلفة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 023</span>
+<h3>القشرة المخية</h3>
+<p>طبقة خارجية من المخ تشارك في وظائف متعددة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 024</span>
+<h3>نصفا المخ</h3>
+<p>الجانبان الأيمن والأيسر المتصلان ببعضهما.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 025</span>
+<h3>الذاكرة</h3>
+<p>قدرة الدماغ على حفظ المعلومات واسترجاعها.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 026</span>
+<h3>الانتباه</h3>
+<p>تركيز الذهن على معلومة أو مهمة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 027</span>
+<h3>التعلّم</h3>
+<p>اكتساب معرفة أو مهارة من الخبرة والتدريب.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 028</span>
+<h3>التوازن</h3>
+<p>المحافظة على وضع الجسم أثناء الوقوف أو الحركة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 029</span>
+<h3>التنسيق</h3>
+<p>تنظيم عمل أجزاء الجسم لإنجاز حركة دقيقة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 030</span>
+<h3>المنبه البصري</h3>
+<p>معلومة ضوئية تستقبلها العين.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 031</span>
+<h3>المنبه السمعي</h3>
+<p>اهتزازات صوتية تلتقطها الأذن.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 032</span>
+<h3>مستقبلات الجلد</h3>
+<p>نهايات متخصصة تستشعر اللمس والحرارة وغيرها.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 033</span>
+<h3>الجهاز المركزي</h3>
+<p>المخ والحبل الشوكي.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 034</span>
+<h3>الجهاز الطرفي</h3>
+<p>الأعصاب التي تصل أجزاء الجسم بالجهاز المركزي.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 035</span>
+<h3>الجهاز الذاتي</h3>
+<p>قسم ينظم كثيرًا من الوظائف الداخلية تلقائيًا.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 036</span>
+<h3>الجهاز الودي</h3>
+<p>يساعد الجسم على الاستعداد للنشاط في مواقف معينة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 037</span>
+<h3>الجهاز نظير الودي</h3>
+<p>يساعد الجسم على الراحة واستعادة التوازن.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 038</span>
+<h3>النبضة العصبية</h3>
+<p>تغير كهربائي ينتقل على طول الخلية العصبية.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 039</span>
+<h3>الدماغ</h3>
+<p>اسم شائع للعضو الذي يضم المخ والمخيخ وجذع الدماغ.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 040</span>
+<h3>الحاجز الدموي الدماغي</h3>
+<p>حاجز انتقائي يساعد على حماية أنسجة الدماغ.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 041</span>
+<h3>السائل الدماغي الشوكي</h3>
+<p>سائل يحيط بالدماغ والحبل الشوكي ويساعد على حمايتهما.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 042</span>
+<h3>الجمجمة</h3>
+<p>عظام تحيط بالدماغ وتحميه.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 043</span>
+<h3>العمود الفقري</h3>
+<p>عظام تحيط بالحبل الشوكي وتدعمه.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 044</span>
+<h3>المهارة الحركية</h3>
+<p>حركة تتطور بالممارسة والتدريب.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 045</span>
+<h3>التركيز</h3>
+<p>الانتباه إلى المهمة وتقليل التشتت.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 046</span>
+<h3>الاسترخاء</h3>
+<p>حالة راحة تساعد الجسم على الهدوء.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 047</span>
+<h3>الإيقاع اليومي</h3>
+<p>نمط يومي يؤثر في النوم واليقظة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 048</span>
+<h3>المعالجة الحسية</h3>
+<p>تنظيم المعلومات التي تصل عبر الحواس.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 049</span>
+<h3>التغذية الراجعة</h3>
+<p>معلومة تساعد الجسم على تعديل الحركة أو السلوك.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 050</span>
+<h3>الإدراك</h3>
+<p>تفسير المعلومات الحسية وفهم معناها.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 051</span>
+<h3>اللغة</h3>
+<p>نظام تواصل يستخدم كلمات وأصواتًا ورموزًا.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 052</span>
+<h3>الذاكرة قصيرة الأمد</h3>
+<p>احتفاظ مؤقت بقدر محدود من المعلومات.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 053</span>
+<h3>الذاكرة طويلة الأمد</h3>
+<p>احتفاظ بالمعلومات والخبرات لفترة طويلة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 054</span>
+<h3>الاستجابة للمؤثر</h3>
+<p>تغيّر في نشاط الجسم بعد وصول معلومة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 055</span>
+<h3>شبكة عصبية</h3>
+<p>خلايا واتصالات تعمل معًا لمعالجة المعلومات.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 056</span>
+<h3>العصب القحفي</h3>
+<p>عصب يرتبط بالدماغ وينقل معلومات أو أوامر.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 057</span>
+<h3>العصب الشوكي</h3>
+<p>عصب يتصل بالحبل الشوكي ويصل الجسم بالجهاز المركزي.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 058</span>
+<h3>المهاد</h3>
+<p>منطقة تساعد في تمرير معلومات حسية إلى مناطق المخ.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 059</span>
+<h3>تحت المهاد</h3>
+<p>منطقة تشارك في تنظيم الجوع والحرارة والنوم.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 060</span>
+<h3>الحُصين</h3>
+<p>منطقة لها دور مهم في الذاكرة والتعلم.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 061</span>
+<h3>اللوزة الدماغية</h3>
+<p>منطقة تشارك في معالجة بعض الانفعالات.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 062</span>
+<h3>الفص الجبهي</h3>
+<p>جزء أمامي يشارك في التخطيط والانتباه والحركة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 063</span>
+<h3>الفص الجداري</h3>
+<p>جزء يشارك في معالجة اللمس ومعلومات الجسم.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 064</span>
+<h3>الفص الصدغي</h3>
+<p>جزء يشارك في السمع واللغة والذاكرة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 065</span>
+<h3>الفص القذالي</h3>
+<p>جزء يشارك في معالجة الرؤية.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 066</span>
+<h3>القشرة الحركية</h3>
+<p>منطقة تشارك في التحكم بالحركة الإرادية.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 067</span>
+<h3>القشرة الحسية</h3>
+<p>منطقة تستقبل جوانب من المعلومات الحسية.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 068</span>
+<h3>القشرة السمعية</h3>
+<p>منطقة تشارك في معالجة الأصوات.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 069</span>
+<h3>القشرة البصرية</h3>
+<p>منطقة تشارك في معالجة الصور.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 070</span>
+<h3>جذع الدماغ</h3>
+<p>جزء يصل الدماغ بالحبل الشوكي ويشارك بوظائف أساسية.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 071</span>
+<h3>المخيخ</h3>
+<p>جزء يساهم في التوازن وتنسيق الحركة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 072</span>
+<h3>الأذن الداخلية</h3>
+<p>تضم أجزاء تشارك في السمع والتوازن.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 073</span>
+<h3>العين</h3>
+<p>عضو يستقبل الضوء ويساعد على الإبصار.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 074</span>
+<h3>الأنف</h3>
+<p>عضو يلتقط جزيئات الروائح.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 075</span>
+<h3>اللسان</h3>
+<p>عضو يشارك في التذوق والكلام.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 076</span>
+<h3>الجلد</h3>
+<p>عضو يحوي مستقبلات حسية كثيرة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 077</span>
+<h3>العضلة</h3>
+<p>نسيج ينقبض وينبسط لإنتاج الحركة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 078</span>
+<h3>الغدة</h3>
+<p>عضو يفرز مواد تساعد على تنظيم وظائف الجسم.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 079</span>
+<h3>التنفس</h3>
+<p>عملية يتبادل فيها الجسم الغازات مع البيئة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 080</span>
+<h3>النبض</h3>
+<p>إيقاع ضربات القلب التي تدفع الدم.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 081</span>
+<h3>العناية بالدماغ</h3>
+<p>عادات عامة مثل النوم والحركة والسلامة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 082</span>
+<h3>الخوذة</h3>
+<p>وسيلة حماية للرأس عند بعض الأنشطة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 083</span>
+<h3>استراحة الشاشة</h3>
+<p>وقت قصير بعيد عن الأجهزة لإراحة العين والجسم.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 084</span>
+<h3>النوم المنتظم</h3>
+<p>مواعيد نوم واستيقاظ متقاربة ومناسبة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 085</span>
+<h3>النشاط البدني</h3>
+<p>حركة الجسم مثل المشي واللعب والرياضة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 086</span>
+<h3>التعلّم النشط</h3>
+<p>مراجعة بالممارسة والسؤال والشرح.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 087</span>
+<h3>التجربة الآمنة</h3>
+<p>نشاط تعليمي لا يعرّض الشخص للأذى.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 088</span>
+<h3>الملاحظة</h3>
+<p>الانتباه إلى تفاصيل ظاهرة وتسجيلها.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 089</span>
+<h3>الفرضية</h3>
+<p>توقع قابل للفحص حول سؤال علمي.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 090</span>
+<h3>المعلومة العلمية</h3>
+<p>معرفة مبنية على الأدلة والبحث.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 091</span>
+<h3>الرسم التوضيحي</h3>
+<p>صورة تساعد على شرح فكرة أو تركيب.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 092</span>
+<h3>النموذج</h3>
+<p>تمثيل مبسط لشيء حقيقي أو عملية.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 093</span>
+<h3>التواصل</h3>
+<p>إرسال المعلومات واستقبالها بين الأطراف.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 094</span>
+<h3>الاستكشاف</h3>
+<p>البحث وطرح الأسئلة لفهم موضوع.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 095</span>
+<h3>المراجعة</h3>
+<p>إعادة قراءة المعلومات أو التدرب عليها.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 096</span>
+<h3>السؤال العلمي</h3>
+<p>سؤال محدد يمكن البحث عن إجابته.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 097</span>
+<h3>الألياف العصبية</h3>
+<p>امتدادات خلوية تنقل الإشارات.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 098</span>
+<h3>السلامة الشخصية</h3>
+<p>خطوات تقلل احتمال حدوث إصابة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 099</span>
+<h3>الصحة النفسية</h3>
+<p>حالة تتعلق بالمشاعر والتعامل مع الحياة.</p>
+</article> <article class="card">
+<span class="badge">مصطلح 100</span>
+<h3>التوازن بين الدراسة والراحة</h3>
+<p>تنظيم الوقت بين العمل والاستراحة.</p>
+</article> </div> </section> <footer class="footer"> <b>🧠 رحلة داخل المخ والجهاز العصبي </b> <div>إعداد الطالب: اكتب اسمك هنا </div> <p>تعلّم، استكشف، ثم اختبر معلوماتك. </p> <div class="sitemap"> <a href="#" onclick="showPage('home');
+ return false">الرئيسية </a> <a href="#" onclick="showPage('brain-page'); return false">أجزاء المخ </a> <a href="#" onclick="showPage('nerves-page'); return false">الأعصاب </a> <a href="#" onclick="showPage('senses-page'); return false">الحواس </a> <a href="#" onclick="showPage('health-page'); return false">الصحة </a> <a href="#" onclick="showPage('quiz-page'); return false">الاختبارات </a> </div> <small>صفحة تعليمية مبسطة للطلاب </small> </footer> <script> document.getElementById('quizForm').addEventListener('submit',function(event){ event.preventDefault(); const answers={ q1:'a',q2:'a',q3:'a',q4:'a'} ; let score=0; let total=Object.keys(answers).length; for(const q in answers){ const choice=this.querySelector('input[name="'+q+'"]:checked'); if(choice&&choice.value===answers[q])score++; } const result=document.getElementById('result'); result.textContent='نتيجتك: '+score+' من '+total+' إجابات صحيحة.'+(score===total?' ممتاز! أحسنت.':score>=2?' أحسنت، راجع الإجابات وحاول مرة أخرى.':' اقرأ الأقسام ثم جرّب مرة أخرى.'); } ); function toggleDetail(button){ const detail=button.nextElementSibling; detail.classList.toggle('open'); button.textContent=detail.classList.contains('open')?'أخفِ المثال':'أظهر مثالًا إضافيًا'} function showPage(id){ document.querySelectorAll('.page-panel').forEach(p=>p.classList.remove('active')); const page=document.getElementById(id); if(page)page.classList.add('active'); window.scrollTo({ top:0,behavior:'smooth'} ); } function filterCards(container,category,button){ const root=document.getElementById(container); root.querySelectorAll('.searchable').forEach(card=>card.style.display=category==='all'||card.dataset.category===category?'':'none'); button.parentElement.querySelectorAll('.tab-button').forEach(b=>b.classList.remove('active')); button.classList.add('active'); } function searchCards(container,term){ const q=term.trim().toLowerCase(); document.querySelectorAll('#'+container+' .searchable').forEach(card=>card.style.display=card.textContent.toLowerCase().includes(q)?'':'none'); } function showQuizTab(id,button){ document.querySelectorAll('.quiz-tab').forEach(e=>e.style.display='none'); document.getElementById(id).style.display='block'; button.parentElement.querySelectorAll('.tab-button').forEach(b=>b.classList.remove('active')); button.classList.add('active'); } const bigData=[['ما الجزء الذي يربط نصفي المخ؟',['الجسم الثفني','المخيخ','العصب'],0],['أي جزء يساعد على التوازن؟',['الفص القذالي','المخيخ','المهاد'],1],['ما الذي ينقل الإشارات في الجسم؟',['الأعصاب','العظام','الشعر'],0],['أين يوجد الحبل الشوكي؟',['داخل العمود الفقري','في المعدة','في الرئة'],0],['أي حاسة تعتمد على العين؟',['السمع','البصر','الشم'],1],['ما وظيفة المستقبلات الحسية؟',['التقاط تغيرات','هضم الطعام','تحريك العظام'],0],['ما الجهاز الذي يضم المخ والحبل الشوكي؟',['العصبي المركزي','الهضمي','التنفسي'],0],['أي فص يرتبط بمعالجة معلومات بصرية؟',['القذالي','الجداري','الصدغي'],0],['ماذا تفعل الأعصاب الحركية؟',['تنقل أوامر للعضلات','تصنع الدم','تحمل الأكسجين'],0],['أي عادة تساعد الصحة العامة؟',['النوم المنتظم','السهر الدائم','تجنب الحركة'],0],['ما اسم الخلية المتخصصة بنقل الإشارات؟',['العصبون','خلية الجلد','خلية الشعر'],0],['أين قد تبدأ بعض الاستجابات الانعكاسية؟',['الحبل الشوكي','الأظافر','الأسنان'],0],['أي عضو يلتقط الضوء؟',['العين','الأذن','الأنف'],0],['ما اسم منطقة الاتصال بين خليتين عصبيتين؟',['المشبك العصبي','الوتر','المفصل'],0],['أي فص يرتبط بالسمع واللغة والذاكرة؟',['الصدغي','القذالي','الجداري'],0],['ما وظيفة المستقبل الحسي؟',['التقاط تغيرات','تكوين العظام','ضخ الدم'],0],['أي جزء يشارك في تنظيم التنفس؟',['جذع الدماغ','الأظافر','الجلد'],0],['ما الحاسة التي تساعد على تمييز الروائح؟',['الشم','التذوق','اللمس'],0],['ما الذي يساعد على حماية الرأس أثناء ركوب الدراجة؟',['الخوذة','القفاز','الحذاء'],0],['أي نوع من الأعصاب يحمل معلومات من المستقبلات؟',['الحسية','الحركية فقط','لا شيء منها'],0],['ماذا تفعل الأعصاب الحركية؟',['تنقل أوامر للعضلات','تعالج الصور وحدها','تنتج الطعام'],0]]; const qRoot=document.getElementById('bigQuestions'); if(qRoot){ qRoot.innerHTML=bigData.map((q,i)=>'<div class="question"> <p>'+(i+1)+'. '+q[0]+' </p>'+q[1].map((a,j)=>'<label class="option"> <input type="radio" name="bigq'+i+'" value="'+j+'"> '+a+' </label>').join('')+' </div>').join(''); document.getElementById('bigQuiz').addEventListener('change',()=>{ const n=document.querySelectorAll('#bigQuestions input:checked').length; document.getElementById('progressBar').style.width=(n/bigData.length*100)+'%'} ); document.getElementById('bigQuiz').addEventListener('submit',e=>{ e.preventDefault(); let score=0; bigData.forEach((q,i)=>{ const a=document.querySelector('input[name="bigq'+i+'"]:checked'); if(a&&Number(a.value)===q[2])score++} ); document.getElementById('bigResult').textContent='نتيجتك: '+score+' من '+bigData.length+'. '+(score>=10?'ممتاز!':score>=6?'عمل جيد، راجع بعض المعلومات.':'تابع القراءة وحاول مرة أخرى.')} )} const tfData=[['المخ والحبل الشوكي جزءان من الجهاز العصبي المركزي.',true],['المخيخ يساعد على التوازن.',true],['الأعصاب لا تنقل أي إشارات.',false],['العين تساعد على حاسة البصر.',true],['الحبل الشوكي يوجد داخل الجمجمة فقط.',false]]; let tfIndex=0; function answerTF(value){ if(tfIndex>=tfData.length)tfIndex=0; const correct=tfData[tfIndex][1]===value; document.getElementById('tfResult').textContent=correct?'إجابة صحيحة! أحسنت.':'ليست الإجابة الصحيحة. راجع الدرس.'; tfIndex++; setTimeout(()=>{ if(tfIndex<tfData.length){ document.getElementById('tfQuestion').textContent=tfData[tfIndex][0]; document.getElementById('tfCount').textContent='السؤال '+(tfIndex+1)+' من '+tfData.length; document.getElementById('tfResult').textContent=''} else{ document.getElementById('tfQuestion').textContent='انتهت الجولة! اضغط إجابة لبدء جولة جديدة.'; document.getElementById('tfCount').textContent=''; tfIndex=0} } ,1100)} const flashData=[['المخيخ','يساعد على التوازن وتنسيق الحركة.'],['الحبل الشوكي','ينقل الرسائل بين المخ والجسم.'],['الأعصاب الحسية','تحمل معلومات من المستقبلات إلى الجهاز العصبي المركزي.'],['الفص القذالي','يعالج جانبًا كبيرًا من المعلومات البصرية.'],['العصبون','خلية متخصصة في استقبال الإشارات ونقلها.'],['الجهاز العصبي الطرفي','يربط الجهاز المركزي ببقية الجسم.'],['جذع الدماغ','يشارك في وظائف أساسية مثل التنفس واليقظة.'],['المنعكس','استجابة سريعة وتلقائية لمثير.']]; let flashIndex=0,flashAnswer=false; function nextFlashcard(){ const title=document.getElementById('flashTitle'),text=document.getElementById('flashText'); if(!flashAnswer){ text.textContent=flashData[flashIndex][1]; flashAnswer=true} else{ flashIndex=(flashIndex+1)%flashData.length; title.textContent=flashData[flashIndex][0]; text.textContent='اضغط البطاقة لترى الإجابة.'; flashAnswer=false} document.getElementById('flashCount').textContent='بطاقة '+(flashIndex+1)+' من '+flashData.length} document.getElementById('flashCount').textContent='بطاقة 1 من '+flashData.length; </script> </body> </html>
